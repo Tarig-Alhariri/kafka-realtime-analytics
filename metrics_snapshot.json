@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-03-29T11:26:20.927553",
+  "total_events": 242,
+  "total_revenue": 12415,
+  "unique_users": 148,
+  "unique_sessions": 20,
+  "conversion_rates": {
+    "view_to_cart": 88.71,
+    "cart_to_purchase": 105.45,
+    "view_to_purchase": 93.55
+  },
+  "average_session_value": 1128.64,
+  "top_customers": [
+    {
+      "user_id": 85,
+      "actions": 8
+    },
+    {
+      "user_id": 9,
+      "actions": 8
+    },
+    {
+      "user_id": 68,
+      "actions": 7
+    },
+    {
+      "user_id": 16,
+      "actions": 5
+    },
+    {
+      "user_id": 38,
+      "actions": 5
+    }
+  ],
+  "top_products": [
+    {
+      "product": "keyboard",
+      "revenue": 3509,
+      "purchases": 11
+    },
+    {
+      "product": "tablet",
+      "revenue": 2902,
+      "purchases": 7
+    },
+    {
+      "product": "headphones",
+      "revenue": 1187,
+      "purchases": 4
+    },
+    {
+      "product": "laptop",
+      "revenue": 1080,
+      "purchases": 6
+    },
+    {
+      "product": "smartphone",
+      "revenue": 632,
+      "purchases": 11
+    }
+  ],
+  "abandoned_sessions": 1,
+  "action_distribution": {
+    "purchase": 58,
+    "view": 62,
+    "logout": 67,
+    "cart": 55
+  }
+}
